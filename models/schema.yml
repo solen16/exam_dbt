@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: music_source
+    database: DST_DB
+    schema: PUBLIC
+    tables:
+      - name: ARTIST
+      - name: ALBUM
+      - name: TRACK
+      - name: GENRE
+      - name: PLAYLIST
+      - name: PLAYLIST_TRACK
+      - name : MEDIA_TYPE
